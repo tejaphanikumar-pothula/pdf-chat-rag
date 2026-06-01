@@ -1,0 +1,177 @@
+[
+  {
+    "role": "user",
+    "content": "hi"
+  },
+  {
+    "role": "assistant",
+    "content": "I could not find this information in the uploaded document.",
+    "citations": [
+      {
+        "page": 16,
+        "snippet": "Page 15: Product Alpha Product Alpha is an AI document intelligence platform launched in 2023.",
+        "score": 0.3594
+      },
+      {
+        "page": 1,
+        "snippet": "Enterprise RAG Evaluation Document",
+        "score": 0.359
+      },
+      {
+        "page": 15,
+        "snippet": "Page 14: Customer Support Support is available 24x7 for premium customers.",
+        "score": 0.3573
+      },
+      {
+        "page": 13,
+        "snippet": "Page 12: Cloud Architecture Production workloads run on Kubernetes clusters hosted in multiple regions.",
+        "score": 0.3565
+      },
+      {
+        "page": 24,
+        "snippet": "Page 23: Release Management Major releases occur quarterly; hotfixes can be deployed anytime.",
+        "score": 0.355
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "What cloud platform architecture is used?"
+  },
+  {
+    "role": "assistant",
+    "content": "Kubernetes clusters",
+    "citations": [
+      {
+        "page": 13,
+        "snippet": "Page 12: Cloud Architecture Production workloads run on Kubernetes clusters hosted in multiple regions.",
+        "score": 0.503
+      },
+      {
+        "page": 3,
+        "snippet": "Page 2: Mission and Vision The company focuses on AI-powered enterprise solutions, cloud modernization, and data analytics.",
+        "score": 0.4582
+      },
+      {
+        "page": 25,
+        "snippet": "Page 24: Analytics Platform The analytics platform processes over 50 million records daily.",
+        "score": 0.4466
+      },
+      {
+        "page": 16,
+        "snippet": "Page 15: Product Alpha Product Alpha is an AI document intelligence platform launched in 2023.",
+        "score": 0.4139
+      },
+      {
+        "page": 17,
+        "snippet": "Page 16: Product Beta Product Beta provides workflow automation for enterprise operations.",
+        "score": 0.3965
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "Which compliance standards are followed?"
+  },
+  {
+    "role": "assistant",
+    "content": "ISO 27001 and SOC 2 security standards",
+    "citations": [
+      {
+        "page": 18,
+        "snippet": "Page 17: Compliance The organization follows ISO 27001 and SOC 2 security standards.",
+        "score": 0.5543
+      },
+      {
+        "page": 20,
+        "snippet": "Page 19: Vendor Management Vendors undergo annual security assessments.",
+        "score": 0.4506
+      },
+      {
+        "page": 23,
+        "snippet": "Page 22: Engineering Standards All production code requires peer review before deployment.",
+        "score": 0.4216
+      },
+      {
+        "page": 1,
+        "snippet": "Enterprise RAG Evaluation Document",
+        "score": 0.4103
+      },
+      {
+        "page": 5,
+        "snippet": "Page 4: IT Asset Policy Employees receive a laptop, monitor, VPN access, headset, and security token.",
+        "score": 0.4083
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "How often must passwords be changed?"
+  },
+  {
+    "role": "assistant",
+    "content": "every 90 days",
+    "citations": [
+      {
+        "page": 11,
+        "snippet": "Page 10: Security Policy Passwords must be changed every 90 days. MFA is mandatory.",
+        "score": 0.6219
+      },
+      {
+        "page": 12,
+        "snippet": "Page 11: Data Retention Customer records are retained for 7 years unless local regulations require longer periods.",
+        "score": 0.4096
+      },
+      {
+        "page": 20,
+        "snippet": "Page 19: Vendor Management Vendors undergo annual security assessments.",
+        "score": 0.3782
+      },
+      {
+        "page": 6,
+        "snippet": "Page 5: Leave Policy Employees receive 24 annual leave days, 12 sick leave days, and 5 personal leave days.",
+        "score": 0.3751
+      },
+      {
+        "page": 18,
+        "snippet": "Page 17: Compliance The organization follows ISO 27001 and SOC 2 security standards.",
+        "score": 0.371
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "What is the RPO?"
+  },
+  {
+    "role": "assistant",
+    "content": "30 minutes",
+    "citations": [
+      {
+        "page": 19,
+        "snippet": "Page 18: Business Continuity Disaster recovery RTO is 4 hours and RPO is 30 minutes.",
+        "score": 0.4906
+      },
+      {
+        "page": 16,
+        "snippet": "Page 15: Product Alpha Product Alpha is an AI document intelligence platform launched in 2023.",
+        "score": 0.3857
+      },
+      {
+        "page": 25,
+        "snippet": "Page 24: Analytics Platform The analytics platform processes over 50 million records daily.",
+        "score": 0.3795
+      },
+      {
+        "page": 18,
+        "snippet": "Page 17: Compliance The organization follows ISO 27001 and SOC 2 security standards.",
+        "score": 0.3772
+      },
+      {
+        "page": 1,
+        "snippet": "Enterprise RAG Evaluation Document",
+        "score": 0.3658
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+Question,Expected Answer,Citation
+Where is NovaTech headquartered?,"Hyderabad, India",Page 1 - Company Overview
+How many employees does the company have?,"2,400 employees",Page 1 - Company Overview
+When are performance reviews conducted?,June and December,Page 8 - Performance Reviews
+What is the insurance coverage amount?,"INR 700,000",Page 6 - Medical Benefits
+What is the disaster recovery RTO?,4 hours,Page 18 - Business Continuity
+What is the RPO?,30 minutes,Page 18 - Business Continuity
+How often must passwords be changed?,Every 90 days,Page 10 - Security Policy
+"What approvals are needed for purchases above INR 500,000?",Director approval,Page 21 - Procurement Policy
+What cloud platform architecture is used?,Kubernetes clusters in multiple regions,Page 12 - Cloud Architecture
+Which compliance standards are followed?,ISO 27001 and SOC 2,Page 17 - Compliance
